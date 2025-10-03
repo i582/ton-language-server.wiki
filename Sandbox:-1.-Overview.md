@@ -1,7 +1,7 @@
 The TON VS Code Sandbox is a graphical interface for working with the local TON blockchain sandbox, designed
 specifically for smart contracts written in the Tolk programming language. Conceptually similar to the Remix IDE for
 Ethereum, this VS Code extension provides a complete development environment that runs entirely locally within your
-editor, requiring no internet connection.
+beloved editor, requiring no internet connection.
 
 ![](https://github.com/user-attachments/assets/3e14a6be-37fb-4698-90f2-630f46a21db7)
 
