@@ -34,7 +34,7 @@ message templates.
 
 The Actions view provides interactive panels for executing blockchain operations and viewing contract details:
 
-| <img width="379" height="550" alt="Screenshot 2025-10-03 at 13 32 12" src="https://github.com/user-attachments/assets/bb7302cc-1955-457d-abd7-069aa4b26699" /> |  <img width="379" height="338" alt="Screenshot 2025-10-03 at 13 31 13" src="https://github.com/user-attachments/assets/68fa99c1-2351-4908-8efc-cd8e5024349f" /> |  <img width="379" height="550" alt="Screenshot 2025-10-03 at 13 32 41" src="https://github.com/user-attachments/assets/30c8e72b-15a5-4f8c-89b7-a916adb47041" /> |
+| ![](https://github.com/user-attachments/assets/bb7302cc-1955-457d-abd7-069aa4b26699) | ![](https://github.com/user-attachments/assets/68fa99c1-2351-4908-8efc-cd8e5024349f) | ![](https://github.com/user-attachments/assets/30c8e72b-15a5-4f8c-89b7-a916adb47041) |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 
 This view enables contract deployment, message sending, get method execution, and inspection of the current contract
