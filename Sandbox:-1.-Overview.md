@@ -55,7 +55,7 @@ contract versions during iterative changes.
 #### Contract Information
 
 The Contract Information panel provides comprehensive contract management capabilities. You can rename contracts, copy
-their base64-encoded addresses, access the contract source code, and remove deployed instance.
+their base64-encoded code, access the contract source code, and remove deployed instance.
 
 The storage details section offers complete information about each storage field, including its size, encoded
 representation, and estimated annual storage costs.
