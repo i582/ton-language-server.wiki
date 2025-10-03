@@ -3,7 +3,7 @@ specifically for smart contracts written in the Tolk programming language. Conce
 Ethereum, this VS Code extension provides a complete development environment that runs entirely locally within your
 editor, requiring no internet connection.
 
-<img width="1496" height="902" alt="Screenshot 2025-10-03 at 12 59 31" src="https://github.com/user-attachments/assets/3e14a6be-37fb-4698-90f2-630f46a21db7" />
+![](https://github.com/user-attachments/assets/3e14a6be-37fb-4698-90f2-630f46a21db7)
 
 
 The Sandbox simplifies essential blockchain development tasks including contract deployment, message sending, and get
@@ -96,7 +96,7 @@ reused multiple times without the risk of state changes requiring complete redep
 The Transaction Details section provides a comprehensive visual representation of the complete transaction execution
 tree, displaying detailed information about each stage in the message chain.
 
-<img width="1108" height="702" alt="Screenshot 2025-10-03 at 12 57 57" src="https://github.com/user-attachments/assets/8f57423a-ce20-423b-87b3-8d0b1458c4aa" />
+![](https://github.com/user-attachments/assets/8f57423a-ce20-423b-87b3-8d0b1458c4aa)
 
 This view enables inspection of the entire message flow, including out-actions and exit codes for each execution stage.
 Hovering over individual nodes reveals the contract state changes that occurred after message processing:
